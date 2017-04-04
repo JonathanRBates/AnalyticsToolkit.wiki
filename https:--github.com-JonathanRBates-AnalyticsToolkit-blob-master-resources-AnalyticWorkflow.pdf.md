@@ -1,0 +1,1 @@
+https://github.com/JonathanRBates/AnalyticsToolkit/blob/master/resources/AnalyticWorkflow.pdf
